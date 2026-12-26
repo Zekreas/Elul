@@ -82,13 +82,12 @@
     e.stopPropagation();
     buton.style.display = "none";
     video.style.display = "block";
-            // video sesiyle karışmasın
+    muzikCal();        // video sesiyle karışmasın
     video.play().catch(() => {});
   });
 
   // Video bitince müzik devam etsin
   video.addEventListener("ended", muzikCal);
-  video.addEventListener("play", () => muzik.pause());
 </script>
 
 </body>
